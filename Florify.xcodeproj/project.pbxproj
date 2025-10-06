@@ -6,6 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5155ACE42E782C8800251E25 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = 5155ACE32E782C8800251E25 /* SwiftyJSON */; };
+		51E1AF9D2E75C37100D3D4DD /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 51E1AF9C2E75C37100D3D4DD /* SDWebImage */; };
+		51E1AFAD2E75C37100D3D4DD /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 51E1AFAC2E75C37100D3D4DD /* FirebaseAuth */; };
+		51E1AFB12E75C37100D3D4DD /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 51E1AFB02E75C37100D3D4DD /* FirebaseCore */; };
+		51E1AFD12E75C37100D3D4DD /* AlamofireDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = 51E1AFD02E75C37100D3D4DD /* AlamofireDynamic */; };
+		51E1AFD22E75C37100D3D4DD /* AlamofireDynamic in Embed Frameworks */ = {isa = PBXBuildFile; productRef = 51E1AFD02E75C37100D3D4DD /* AlamofireDynamic */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		51E1AFD82E75D46B00D3D4DD /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 51E1AFD72E75D46B00D3D4DD /* GoogleSignIn */; };
+		51E1AFDA2E75D46B00D3D4DD /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 51E1AFD92E75D46B00D3D4DD /* GoogleSignInSwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		51E1AFD32E75C37100D3D4DD /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				51E1AFD22E75C37100D3D4DD /* AlamofireDynamic in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		1D19E6FE2E69B86C00F2AD6B /* Florify.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Florify.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +61,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				51E1AFD82E75D46B00D3D4DD /* GoogleSignIn in Frameworks */,
+				5155ACE42E782C8800251E25 /* SwiftyJSON in Frameworks */,
+				51E1AF9D2E75C37100D3D4DD /* SDWebImage in Frameworks */,
+				51E1AFD12E75C37100D3D4DD /* AlamofireDynamic in Frameworks */,
+				51E1AFDA2E75D46B00D3D4DD /* GoogleSignInSwift in Frameworks */,
+				51E1AFB12E75C37100D3D4DD /* FirebaseCore in Frameworks */,
+				51E1AFAD2E75C37100D3D4DD /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				1D19E7002E69B86C00F2AD6B /* Florify */,
+				51801D642E757C7A0073C2D7 /* Frameworks */,
 				1D19E6FF2E69B86C00F2AD6B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -58,6 +91,13 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		51801D642E757C7A0073C2D7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -68,6 +108,7 @@
 				1D19E6FA2E69B86C00F2AD6B /* Sources */,
 				1D19E6FB2E69B86C00F2AD6B /* Frameworks */,
 				1D19E6FC2E69B86C00F2AD6B /* Resources */,
+				51E1AFD32E75C37100D3D4DD /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -78,6 +119,13 @@
 			);
 			name = Florify;
 			packageProductDependencies = (
+				51E1AF9C2E75C37100D3D4DD /* SDWebImage */,
+				51E1AFAC2E75C37100D3D4DD /* FirebaseAuth */,
+				51E1AFB02E75C37100D3D4DD /* FirebaseCore */,
+				51E1AFD02E75C37100D3D4DD /* AlamofireDynamic */,
+				51E1AFD72E75D46B00D3D4DD /* GoogleSignIn */,
+				51E1AFD92E75D46B00D3D4DD /* GoogleSignInSwift */,
+				5155ACE32E782C8800251E25 /* SwiftyJSON */,
 			);
 			productName = Florify;
 			productReference = 1D19E6FE2E69B86C00F2AD6B /* Florify.app */;
@@ -107,6 +155,13 @@
 			);
 			mainGroup = 1D19E6F52E69B86C00F2AD6B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1D19E7472E6A8C8600F2AD6B /* XCRemoteSwiftPackageReference "SDWebImage" */,
+				51801D0D2E7508C90073C2D7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				51801D132E750A4B0073C2D7 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				51E1AFD62E75D46B00D3D4DD /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				5155ACE22E782C8800251E25 /* XCRemoteSwiftPackageReference "SwiftyJSON" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1D19E6FF2E69B86C00F2AD6B /* Products */;
 			projectDirPath = "";
@@ -150,9 +205,8 @@
 				INFOPLIST_FILE = Florify/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -178,9 +232,8 @@
 				INFOPLIST_FILE = Florify/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -337,6 +390,87 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1D19E7472E6A8C8600F2AD6B /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImage.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.21.2;
+			};
+		};
+		5155ACE22E782C8800251E25 /* XCRemoteSwiftPackageReference "SwiftyJSON" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyJSON/SwiftyJSON";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+		51801D0D2E7508C90073C2D7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "http://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.2.0;
+			};
+		};
+		51801D132E750A4B0073C2D7 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+		51E1AFD62E75D46B00D3D4DD /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5155ACE32E782C8800251E25 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5155ACE22E782C8800251E25 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+		51E1AF9C2E75C37100D3D4DD /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1D19E7472E6A8C8600F2AD6B /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+		51E1AFAC2E75C37100D3D4DD /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 51801D0D2E7508C90073C2D7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		51E1AFB02E75C37100D3D4DD /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 51801D0D2E7508C90073C2D7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		51E1AFD02E75C37100D3D4DD /* AlamofireDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 51801D132E750A4B0073C2D7 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = AlamofireDynamic;
+		};
+		51E1AFD72E75D46B00D3D4DD /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 51E1AFD62E75D46B00D3D4DD /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		51E1AFD92E75D46B00D3D4DD /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 51E1AFD62E75D46B00D3D4DD /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1D19E6F62E69B86C00F2AD6B /* Project object */;
 }
